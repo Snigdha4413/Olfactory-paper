@@ -1,0 +1,4 @@
+data/raw/
+features/openpom_model*/
+features/openpom_best*/
+__pycache__/
