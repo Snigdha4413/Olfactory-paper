@@ -1,0 +1,49 @@
+=== POM features across seeds (Level 1, cosine of mean vectors) ===
+                 r_all              partial_r              r_zero_overlap              r_Bushdid              r_Ravia              r_Snitz             
+                  mean    std count      mean    std count           mean    std count      mean    std count    mean    std count    mean    std count
+variant                                                                                                                                                
+pom_emb          0.317  0.010     3     0.106  0.023     3          0.193  0.005     3     0.456  0.006     3   0.205  0.026     3   0.379  0.006     3
+pom_emb_noleak   0.319  0.010     3     0.117  0.008     3          0.204  0.018     3     0.447  0.001     3   0.209  0.014     3   0.390  0.037     3
+pom_pred         0.318  0.010     3     0.139  0.005     3          0.213  0.008     3     0.432  0.013     3   0.282  0.008     3   0.372  0.011     3
+pom_pred_noleak  0.311  0.007     3     0.129  0.005     3          0.201  0.002     3     0.428  0.009     3   0.279  0.016     3   0.353  0.006     3
+
+zero-overlap pairs per study x size bin:
+ size_bin  1-4  5-10  11-20  21+
+study                          
+Bushdid     0    20     20   20
+Ravia       2    73      0    0
+Snitz      15    51     37   80
+
+=== Zero-overlap pairs: Pearson r by component count ===
+    feature_set  n_seeds size_bin  n_pairs  pearson  ci_low  ci_high  shuffled_pearson
+         morgan        1      1-4       17    0.265  -0.304    0.663             0.049
+         morgan        1     5-10      144    0.005  -0.140    0.167             0.064
+         morgan        1    11-20       57    0.285   0.065    0.500             0.280
+         morgan        1      21+      100    0.390   0.266    0.512             0.385
+         morgan        1      all      318    0.197   0.098    0.305             0.215
+     rdkit_desc        1      1-4       17    0.224  -0.126    0.569            -0.021
+     rdkit_desc        1     5-10      144   -0.088  -0.250    0.069             0.014
+     rdkit_desc        1    11-20       57    0.152  -0.108    0.384             0.005
+     rdkit_desc        1      21+      100    0.261   0.081    0.446             0.142
+     rdkit_desc        1      all      318    0.069  -0.048    0.180             0.061
+        pom_emb        3      1-4       17    0.381  -0.178    0.710             0.073
+        pom_emb        3     5-10      144   -0.045  -0.194    0.109             0.065
+        pom_emb        3    11-20       57    0.335   0.117    0.534             0.295
+        pom_emb        3      21+      100    0.389   0.267    0.504             0.391
+        pom_emb        3      all      318    0.195   0.092    0.296             0.219
+ pom_emb_noleak        3      1-4       17    0.378  -0.153    0.694             0.079
+ pom_emb_noleak        3     5-10      144   -0.011  -0.162    0.139             0.084
+ pom_emb_noleak        3    11-20       57    0.355   0.145    0.547             0.287
+ pom_emb_noleak        3      21+      100    0.370   0.242    0.491             0.383
+ pom_emb_noleak        3      all      318    0.206   0.106    0.305             0.224
+       pom_pred        3      1-4       17    0.284  -0.416    0.692             0.071
+       pom_pred        3     5-10      144    0.053  -0.099    0.215             0.078
+       pom_pred        3    11-20       57    0.326   0.130    0.515             0.293
+       pom_pred        3      21+      100    0.363   0.243    0.479             0.367
+       pom_pred        3      all      318    0.215   0.120    0.318             0.223
+pom_pred_noleak        3      1-4       17    0.225  -0.427    0.647             0.036
+pom_pred_noleak        3     5-10      144    0.044  -0.108    0.198             0.086
+pom_pred_noleak        3    11-20       57    0.326   0.129    0.512             0.298
+pom_pred_noleak        3      21+      100    0.353   0.231    0.471             0.359
+pom_pred_noleak        3      all      318    0.203   0.108    0.304             0.221
+saved figure

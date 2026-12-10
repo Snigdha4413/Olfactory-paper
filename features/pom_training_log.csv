@@ -1,0 +1,2 @@
+variant,n_train,best_epoch,valid_auroc,test_auroc,n_exported
+standard,3987,34,0.8745931830094404,0.870794260344028,538

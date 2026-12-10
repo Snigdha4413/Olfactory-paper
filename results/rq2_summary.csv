@@ -1,0 +1,4 @@
+feature_set,pop_r,indiv_r_pop,indiv_r_own,gap,pop_ceiling,loso_ceiling,retest_ceiling
+morgan,0.373,0.118,0.039,0.255,0.693,0.229,0.214
+pom_emb_noleak,0.398,0.126,0.067,0.272,0.693,0.229,0.214
+rdkit_desc,0.37,0.117,0.05,0.253,0.693,0.229,0.214

@@ -1,0 +1,9 @@
+training on 3987 molecules (standard), device cpu
+epoch 5: valid AUROC 0.8334 (best 0.8334 @ 5)  93s
+epoch 10: valid AUROC 0.8613 (best 0.8613 @ 10)  180s
+epoch 15: valid AUROC 0.8661 (best 0.8700 @ 13)  268s
+epoch 20: valid AUROC 0.8718 (best 0.8724 @ 19)  353s
+epoch 25: valid AUROC 0.8716 (best 0.8724 @ 19)  440s
+epoch 30: valid AUROC 0.8709 (best 0.8724 @ 19)  526s
+best epoch 19; test macro-AUROC 0.8701 (openpom single model ~0.88)
+exported 538/538 molecules

@@ -1,0 +1,40 @@
+done pom_emb_noleak
+done rdkit_desc
+done morgan
+
+=== RQ2 summary (mean over 23 descriptors) ===
+                 pop_r  indiv_r_pop  ...  loso_ceiling  retest_ceiling
+feature_set                         ...                              
+morgan          0.138        0.046  ...         0.102           0.107
+pom_emb_noleak  0.162        0.056  ...         0.102           0.107
+rdkit_desc      0.149        0.060  ...         0.102           0.107
+
+[3 rows x 7 columns]
+
+=== pom_emb_noleak by descriptor ===
+  descriptor  pop_r  indiv_r_pop  indiv_r_own  pop_ceiling  loso_ceiling  retest_ceiling
+PLEASANTNESS  0.541        0.303        0.278        0.939         0.512           0.472
+       FRUIT  0.354        0.129       -0.096        0.244         0.129           0.028
+ FAMILIARITY  0.346        0.110        0.063        0.836         0.281           0.200
+       SWEET  0.332        0.063       -0.035        0.364         0.142           0.202
+        SOUR  0.283        0.071       -0.104        0.116         0.021           0.350
+   INTENSITY  0.275        0.153        0.114        0.961         0.555           0.408
+      SWEATY  0.216        0.015       -0.109        0.191         0.047          -0.110
+       BURNT  0.215        0.049       -0.075        0.045         0.049          -0.043
+      FLOWER  0.189        0.058       -0.149        0.201         0.060           0.145
+       MUSKY  0.187        0.000       -0.108        0.151         0.042          -0.043
+     DECAYED  0.154        0.069       -0.129        0.037         0.069           0.280
+      GARLIC  0.143        0.131        0.043        0.088         0.066           0.210
+    CHEMICAL  0.132        0.029       -0.109        0.151         0.046           0.037
+      SPICES  0.124        0.087       -0.067        0.038         0.064          -0.278
+        FISH  0.118        0.020       -0.056        0.082         0.030           0.329
+        WOOD  0.116        0.029       -0.201        0.071         0.058           0.075
+        WARM  0.112        0.017       -0.110       -0.068         0.003           0.193
+      BAKERY  0.057        0.013       -0.114        0.125         0.045           0.286
+        COLD  0.053        0.009       -0.170        0.021        -0.018           0.187
+     AMMONIA -0.024        0.020       -0.157        0.039         0.066          -0.279
+       GRASS -0.049       -0.043       -0.165        0.075         0.045          -0.331
+      EDIBLE -0.050       -0.011       -0.121        0.034        -0.007           0.091
+        ACID -0.102       -0.035       -0.116        0.141         0.036           0.045
+saved figure
+DONE

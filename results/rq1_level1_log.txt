@@ -1,0 +1,216 @@
+
+=== By dataset ===
+dataset     feature_set  n_pairs  pearson  ci_low  ci_high  shuffled_pearson
+    all         overlap      732    0.449   0.386    0.509               NaN
+    all          morgan      732    0.340   0.284    0.400             0.229
+    all      rdkit_desc      732    0.335   0.281    0.400             0.077
+    all         pom_emb      732    0.318   0.265    0.375             0.226
+    all  pom_emb_noleak      732    0.324   0.272    0.382             0.224
+    all        pom_pred      732    0.326   0.273    0.384             0.231
+    all pom_pred_noleak      732    0.303   0.250    0.360             0.226
+Bushdid         overlap      260    0.608   0.523    0.683               NaN
+Bushdid          morgan      260    0.447   0.326    0.556             0.065
+Bushdid      rdkit_desc      260    0.521   0.433    0.599             0.027
+Bushdid         pom_emb      260    0.462   0.357    0.563             0.063
+Bushdid  pom_emb_noleak      260    0.447   0.340    0.551             0.058
+Bushdid        pom_pred      260    0.443   0.338    0.543             0.062
+Bushdid pom_pred_noleak      260    0.417   0.298    0.527             0.050
+  Ravia         overlap      234    0.312   0.189    0.431               NaN
+  Ravia          morgan      234    0.268   0.151    0.382             0.155
+  Ravia      rdkit_desc      234    0.201   0.080    0.313             0.059
+  Ravia         pom_emb      234    0.182   0.054    0.296             0.142
+  Ravia  pom_emb_noleak      234    0.213   0.085    0.324             0.145
+  Ravia        pom_pred      234    0.287   0.164    0.399             0.144
+  Ravia pom_pred_noleak      234    0.263   0.140    0.376             0.142
+  Snitz         overlap      238    0.338   0.233    0.438               NaN
+  Snitz          morgan      238    0.393   0.293    0.483             0.365
+  Snitz      rdkit_desc      238    0.261   0.136    0.370             0.111
+  Snitz         pom_emb      238    0.381   0.277    0.481             0.365
+  Snitz  pom_emb_noleak      238    0.399   0.298    0.495             0.355
+  Snitz        pom_pred      238    0.383   0.276    0.480             0.366
+  Snitz pom_pred_noleak      238    0.351   0.248    0.452             0.362
+Ravia 1         overlap       85    0.350   0.067    0.560               NaN
+Ravia 1          morgan       85    0.125  -0.103    0.340             0.083
+Ravia 1      rdkit_desc       85    0.152  -0.097    0.356             0.019
+Ravia 1         pom_emb       85    0.101  -0.135    0.315             0.066
+Ravia 1  pom_emb_noleak       85    0.099  -0.128    0.302             0.069
+Ravia 1        pom_pred       85    0.132  -0.110    0.334             0.083
+Ravia 1 pom_pred_noleak       85    0.057  -0.172    0.266             0.102
+Ravia 2         overlap       91    0.399   0.224    0.539               NaN
+Ravia 2          morgan       91    0.526   0.395    0.652             0.185
+Ravia 2      rdkit_desc       91    0.368   0.176    0.524             0.040
+Ravia 2         pom_emb       91    0.353   0.175    0.510             0.169
+Ravia 2  pom_emb_noleak       91    0.435   0.265    0.579             0.181
+Ravia 2        pom_pred       91    0.603   0.475    0.717             0.170
+Ravia 2 pom_pred_noleak       91    0.563   0.425    0.688             0.148
+Ravia 4         overlap       48    0.556   0.380    0.697               NaN
+Ravia 4          morgan       48    0.451   0.251    0.655             0.280
+Ravia 4      rdkit_desc       48    0.332   0.106    0.539             0.094
+Ravia 4         pom_emb       48    0.317   0.065    0.557             0.226
+Ravia 4  pom_emb_noleak       48    0.281   0.065    0.484             0.218
+Ravia 4        pom_pred       48    0.321   0.121    0.556             0.211
+Ravia 4 pom_pred_noleak       48    0.324   0.124    0.541             0.205
+Ravia 5         overlap       10    0.253  -0.468    0.857               NaN
+Ravia 5          morgan       10    0.349  -0.348    0.893             0.269
+Ravia 5      rdkit_desc       10    0.186  -0.456    0.913             0.068
+Ravia 5         pom_emb       10    0.231  -0.494    0.814             0.208
+Ravia 5  pom_emb_noleak       10    0.228  -0.452    0.900             0.152
+Ravia 5        pom_pred       10    0.343  -0.185    0.906             0.223
+Ravia 5 pom_pred_noleak       10    0.367  -0.108    0.905             0.205
+Snitz 1         overlap      147      NaN     NaN      NaN               NaN
+Snitz 1          morgan      147    0.558   0.455    0.648             0.533
+Snitz 1      rdkit_desc      147    0.357   0.182    0.498             0.260
+Snitz 1         pom_emb      147    0.529   0.424    0.622             0.525
+Snitz 1  pom_emb_noleak      147    0.527   0.417    0.620             0.508
+Snitz 1        pom_pred      147    0.512   0.406    0.605             0.496
+Snitz 1 pom_pred_noleak      147    0.466   0.357    0.566             0.476
+Snitz 2         overlap       91    0.304   0.106    0.470               NaN
+Snitz 2          morgan       91    0.121  -0.092    0.303             0.095
+Snitz 2      rdkit_desc       91    0.160  -0.045    0.337             0.005
+Snitz 2         pom_emb       91    0.163  -0.060    0.364             0.057
+Snitz 2  pom_emb_noleak       91    0.160  -0.053    0.356             0.055
+Snitz 2        pom_pred       91    0.103  -0.112    0.308             0.073
+Snitz 2 pom_pred_noleak       91    0.088  -0.131    0.291             0.073
+
+=== By component count (max of the pair) ===
+  study size_bin     feature_set  n_pairs  pearson  ci_low  ci_high  shuffled_pearson  target_sd
+ pooled      2-4         overlap       14      NaN     NaN      NaN               NaN      0.124
+ pooled      2-4          morgan       14    0.375  -0.314    0.763             0.113      0.124
+ pooled      2-4      rdkit_desc       14    0.225  -0.204    0.612             0.035      0.124
+ pooled      2-4         pom_emb       14    0.540  -0.028    0.831             0.137      0.124
+ pooled      2-4  pom_emb_noleak       14    0.559  -0.034    0.861             0.141      0.124
+ pooled      2-4        pom_pred       14    0.414  -0.433    0.808             0.160      0.124
+ pooled      2-4 pom_pred_noleak       14    0.445  -0.328    0.802             0.137      0.124
+ pooled     5-10         overlap      360    0.280   0.177    0.373               NaN      0.145
+ pooled     5-10          morgan      360    0.242   0.146    0.330             0.112      0.145
+ pooled     5-10      rdkit_desc      360    0.204   0.100    0.296             0.022      0.145
+ pooled     5-10         pom_emb      360    0.194   0.095    0.281             0.105      0.145
+ pooled     5-10  pom_emb_noleak      360    0.209   0.111    0.299             0.105      0.145
+ pooled     5-10        pom_pred      360    0.250   0.155    0.337             0.112      0.145
+ pooled     5-10 pom_pred_noleak      360    0.208   0.112    0.294             0.109      0.145
+ pooled    11-20         overlap      154    0.666   0.579    0.742               NaN      0.163
+ pooled    11-20          morgan      154    0.522   0.441    0.596             0.340      0.163
+ pooled    11-20      rdkit_desc      154    0.520   0.413    0.622             0.084      0.163
+ pooled    11-20         pom_emb      154    0.497   0.417    0.573             0.329      0.163
+ pooled    11-20  pom_emb_noleak      154    0.492   0.416    0.569             0.321      0.163
+ pooled    11-20        pom_pred      154    0.464   0.386    0.543             0.322      0.163
+ pooled    11-20 pom_pred_noleak      154    0.443   0.367    0.521             0.315      0.163
+ pooled    21-30         overlap      160    0.547   0.437    0.642               NaN      0.164
+ pooled    21-30          morgan      160    0.387   0.294    0.484             0.265      0.164
+ pooled    21-30      rdkit_desc      160    0.452   0.337    0.567             0.094      0.164
+ pooled    21-30         pom_emb      160    0.361   0.274    0.458             0.260      0.164
+ pooled    21-30  pom_emb_noleak      160    0.342   0.258    0.436             0.252      0.164
+ pooled    21-30        pom_pred      160    0.337   0.251    0.430             0.251      0.164
+ pooled    21-30 pom_pred_noleak      160    0.313   0.230    0.401             0.244      0.164
+ pooled      31+         overlap       41      NaN     NaN      NaN               NaN      0.129
+ pooled      31+          morgan       41    0.624   0.472    0.762             0.619      0.129
+ pooled      31+      rdkit_desc       41    0.404   0.135    0.620             0.310      0.129
+ pooled      31+         pom_emb       41    0.591   0.439    0.736             0.620      0.129
+ pooled      31+  pom_emb_noleak       41    0.575   0.400    0.734             0.602      0.129
+ pooled      31+        pom_pred       41    0.586   0.417    0.733             0.579      0.129
+ pooled      31+ pom_pred_noleak       41    0.532   0.347    0.695             0.568      0.129
+Bushdid     5-10         overlap       80    0.452   0.251    0.651               NaN      0.176
+Bushdid     5-10          morgan       80    0.367   0.135    0.576            -0.002      0.176
+Bushdid     5-10      rdkit_desc       80    0.342   0.157    0.530             0.017      0.176
+Bushdid     5-10         pom_emb       80    0.394   0.193    0.587             0.014      0.176
+Bushdid     5-10  pom_emb_noleak       80    0.361   0.149    0.557             0.012      0.176
+Bushdid     5-10        pom_pred       80    0.398   0.195    0.597            -0.001      0.176
+Bushdid     5-10 pom_pred_noleak       80    0.345   0.116    0.555            -0.014      0.176
+Bushdid    11-20         overlap      100    0.664   0.562    0.758               NaN      0.172
+Bushdid    11-20          morgan      100    0.589   0.458    0.713             0.013      0.172
+Bushdid    11-20      rdkit_desc      100    0.565   0.445    0.677             0.004      0.172
+Bushdid    11-20         pom_emb      100    0.601   0.471    0.709             0.005      0.172
+Bushdid    11-20  pom_emb_noleak      100    0.614   0.493    0.721            -0.000      0.172
+Bushdid    11-20        pom_pred      100    0.590   0.454    0.704             0.020      0.172
+Bushdid    11-20 pom_pred_noleak      100    0.595   0.468    0.707            -0.001      0.172
+Bushdid    21-30         overlap       80    0.681   0.564    0.783               NaN      0.178
+Bushdid    21-30          morgan       80    0.681   0.580    0.774            -0.015      0.178
+Bushdid    21-30      rdkit_desc       80    0.655   0.537    0.745             0.006      0.178
+Bushdid    21-30         pom_emb       80    0.658   0.554    0.753            -0.005      0.178
+Bushdid    21-30  pom_emb_noleak       80    0.636   0.530    0.736            -0.014      0.178
+Bushdid    21-30        pom_pred       80    0.602   0.488    0.709             0.011      0.178
+Bushdid    21-30 pom_pred_noleak       80    0.593   0.482    0.698             0.002      0.178
+  Ravia     5-10         overlap      174    0.364   0.210    0.491               NaN      0.136
+  Ravia     5-10          morgan      174    0.322   0.182    0.440             0.125      0.136
+  Ravia     5-10      rdkit_desc      174    0.265   0.109    0.396             0.028      0.136
+  Ravia     5-10         pom_emb      174    0.198   0.055    0.329             0.111      0.136
+  Ravia     5-10  pom_emb_noleak      174    0.239   0.091    0.365             0.119      0.136
+  Ravia     5-10        pom_pred      174    0.350   0.212    0.471             0.117      0.136
+  Ravia     5-10 pom_pred_noleak      174    0.295   0.151    0.415             0.115      0.136
+  Ravia    11-20         overlap       17    0.603   0.361    0.781               NaN      0.131
+  Ravia    11-20          morgan       17    0.628   0.411    0.826             0.273      0.131
+  Ravia    11-20      rdkit_desc       17    0.369  -0.130    0.737             0.035      0.131
+  Ravia    11-20         pom_emb       17    0.417   0.052    0.741             0.199      0.131
+  Ravia    11-20  pom_emb_noleak       17    0.295  -0.066    0.622             0.177      0.131
+  Ravia    11-20        pom_pred       17    0.331   0.035    0.670             0.164      0.131
+  Ravia    11-20 pom_pred_noleak       17    0.343   0.050    0.632             0.192      0.131
+  Ravia    21-30         overlap       41    0.473   0.199    0.667               NaN      0.160
+  Ravia    21-30          morgan       41    0.419   0.171    0.626             0.240      0.160
+  Ravia    21-30      rdkit_desc       41    0.175  -0.054    0.456             0.079      0.160
+  Ravia    21-30         pom_emb       41    0.159  -0.100    0.429             0.173      0.160
+  Ravia    21-30  pom_emb_noleak       41    0.157  -0.097    0.393             0.161      0.160
+  Ravia    21-30        pom_pred       41    0.292   0.082    0.506             0.193      0.160
+  Ravia    21-30 pom_pred_noleak       41    0.315   0.096    0.517             0.157      0.160
+  Snitz      2-4         overlap       12      NaN     NaN      NaN               NaN      0.133
+  Snitz      2-4          morgan       12    0.386  -0.237    0.774             0.120      0.133
+  Snitz      2-4      rdkit_desc       12    0.198  -0.234    0.584             0.036      0.133
+  Snitz      2-4         pom_emb       12    0.547  -0.000    0.853             0.145      0.133
+  Snitz      2-4  pom_emb_noleak       12    0.560  -0.014    0.882             0.152      0.133
+  Snitz      2-4        pom_pred       12    0.412  -0.397    0.795             0.169      0.133
+  Snitz      2-4 pom_pred_noleak       12    0.456  -0.331    0.814             0.145      0.133
+  Snitz     5-10         overlap      106    0.397   0.240    0.534               NaN      0.132
+  Snitz     5-10          morgan      106    0.242   0.065    0.398             0.223      0.132
+  Snitz     5-10      rdkit_desc      106    0.130  -0.051    0.307             0.022      0.132
+  Snitz     5-10         pom_emb      106    0.189  -0.012    0.373             0.204      0.132
+  Snitz     5-10  pom_emb_noleak      106    0.208   0.005    0.394             0.194      0.132
+  Snitz     5-10        pom_pred      106    0.195   0.013    0.362             0.223      0.132
+  Snitz     5-10 pom_pred_noleak      106    0.154  -0.042    0.332             0.220      0.132
+  Snitz    11-20         overlap       37      NaN     NaN      NaN               NaN      0.104
+  Snitz    11-20          morgan       37    0.582   0.371    0.739             0.524      0.104
+  Snitz    11-20      rdkit_desc       37    0.334  -0.009    0.618             0.128      0.104
+  Snitz    11-20         pom_emb       37    0.571   0.318    0.738             0.525      0.104
+  Snitz    11-20  pom_emb_noleak       37    0.602   0.355    0.763             0.519      0.104
+  Snitz    11-20        pom_pred       37    0.552   0.330    0.709             0.516      0.104
+  Snitz    11-20 pom_pred_noleak       37    0.518   0.281    0.680             0.510      0.104
+  Snitz    21-30         overlap       39      NaN     NaN      NaN               NaN      0.125
+  Snitz    21-30          morgan       39    0.540   0.357    0.691             0.553      0.125
+  Snitz    21-30      rdkit_desc       39    0.477   0.205    0.706             0.231      0.125
+  Snitz    21-30         pom_emb       39    0.503   0.318    0.662             0.553      0.125
+  Snitz    21-30  pom_emb_noleak       39    0.493   0.293    0.674             0.531      0.125
+  Snitz    21-30        pom_pred       39    0.512   0.330    0.665             0.511      0.125
+  Snitz    21-30 pom_pred_noleak       39    0.475   0.291    0.634             0.500      0.125
+  Snitz      31+         overlap       41      NaN     NaN      NaN               NaN      0.129
+  Snitz      31+          morgan       41    0.624   0.472    0.762             0.619      0.129
+  Snitz      31+      rdkit_desc       41    0.404   0.135    0.620             0.310      0.129
+  Snitz      31+         pom_emb       41    0.591   0.439    0.736             0.620      0.129
+  Snitz      31+  pom_emb_noleak       41    0.575   0.400    0.734             0.602      0.129
+  Snitz      31+        pom_pred       41    0.586   0.417    0.733             0.579      0.129
+  Snitz      31+ pom_pred_noleak       41    0.532   0.347    0.695             0.568      0.129
+
+=== Beyond overlap and size ===
+dataset     feature_set  n_pairs  partial_r_given_overlap_and_size  n_zero_overlap  pearson_zero_overlap
+    all          morgan      732                             0.113             318                 0.197
+    all      rdkit_desc      732                             0.028             318                 0.069
+    all         pom_emb      732                             0.101             318                 0.189
+    all  pom_emb_noleak      732                             0.123             318                 0.213
+    all        pom_pred      732                             0.143             318                 0.216
+    all pom_pred_noleak      732                             0.126             318                 0.198
+Bushdid          morgan      260                            -0.080              60                -0.263
+Bushdid      rdkit_desc      260                             0.076              60                 0.060
+Bushdid         pom_emb      260                            -0.009              60                -0.147
+Bushdid  pom_emb_noleak      260                            -0.015              60                -0.155
+Bushdid        pom_pred      260                             0.011              60                -0.172
+Bushdid pom_pred_noleak      260                             0.001              60                -0.197
+  Ravia          morgan      234                             0.151              75                 0.213
+  Ravia      rdkit_desc      234                             0.008              75                 0.023
+  Ravia         pom_emb      234                            -0.027              75                -0.020
+  Ravia  pom_emb_noleak      234                             0.052              75                 0.131
+  Ravia        pom_pred      234                             0.179              75                 0.289
+  Ravia pom_pred_noleak      234                             0.148              75                 0.217
+  Snitz          morgan      238                             0.201             183                 0.416
+  Snitz      rdkit_desc      238                             0.050             183                 0.228
+  Snitz         pom_emb      238                             0.199             183                 0.396
+  Snitz  pom_emb_noleak      238                             0.225             183                 0.409
+  Snitz        pom_pred      238                             0.200             183                 0.396
+  Snitz pom_pred_noleak      238                             0.168             183                 0.368
+saved /home/claude/olfactory-paper/figures/fig3_rq1_by_size_draft.png

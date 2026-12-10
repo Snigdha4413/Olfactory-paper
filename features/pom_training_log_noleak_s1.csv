@@ -1,0 +1,2 @@
+variant,n_train,best_epoch,valid_auroc,test_auroc,n_exported
+_noleak_s1,3579,20,0.8668198610292798,0.874736104302488,538

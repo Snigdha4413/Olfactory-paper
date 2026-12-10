@@ -1,0 +1,60 @@
+
+=== leave-mixture-out: Pearson r ===
+test_study                  Bushdid  Ravia  Snitz    all
+model variant                                           
+rf    base                    0.572  0.264  0.493  0.487
+      base+morgan             0.571  0.234  0.478  0.467
+      base+pom_emb            0.567  0.142  0.369  0.431
+      base+pom_emb_noleak     0.554  0.164  0.540  0.460
+      base+pom_pred           0.553  0.231  0.480  0.454
+      base+pom_pred_noleak    0.568  0.241  0.405  0.454
+      base+rdkit_desc         0.585  0.269  0.374  0.464
+      morgan_only             0.544  0.198  0.431  0.440
+      pom_emb_noleak_only     0.510  0.103  0.496  0.421
+      pom_emb_only            0.520  0.064  0.349  0.391
+      pom_pred_noleak_only    0.515  0.198  0.377  0.417
+      pom_pred_only           0.499  0.195  0.458  0.418
+      rdkit_desc_only         0.544  0.234  0.331  0.430
+ridge base                    0.602  0.270  0.126  0.430
+      base+morgan             0.566  0.258  0.349  0.432
+      base+pom_emb            0.574  0.165  0.332  0.411
+      base+pom_emb_noleak     0.583  0.162  0.213  0.392
+      base+pom_pred           0.593  0.211  0.417  0.439
+      base+pom_pred_noleak    0.579  0.214  0.304  0.420
+      base+rdkit_desc         0.587  0.239  0.208  0.395
+      morgan_only             0.349  0.196  0.396  0.317
+      pom_emb_noleak_only     0.371  0.147  0.431  0.320
+      pom_emb_only            0.416  0.124  0.381  0.314
+      pom_pred_noleak_only    0.394  0.064  0.360  0.295
+      pom_pred_only           0.415  0.153  0.418  0.327
+      rdkit_desc_only         0.471  0.227  0.316  0.310
+
+=== cross-study: Pearson r ===
+test_study                  Bushdid  Ravia  Snitz    all
+model variant                                           
+rf    base                    0.375  0.352  0.285  0.341
+      base+morgan             0.479  0.239  0.088  0.320
+      base+pom_emb            0.470  0.189 -0.073  0.255
+      base+pom_emb_noleak     0.463  0.247 -0.111  0.257
+      base+pom_pred           0.490  0.253  0.054  0.302
+      base+pom_pred_noleak    0.438  0.284  0.066  0.305
+      base+rdkit_desc         0.513  0.269  0.108  0.317
+      morgan_only             0.420  0.203  0.029  0.291
+      pom_emb_noleak_only     0.368  0.168 -0.199  0.186
+      pom_emb_only            0.388  0.159 -0.044  0.228
+      pom_pred_noleak_only    0.367  0.246  0.100  0.281
+      pom_pred_only           0.382  0.171  0.198  0.270
+      rdkit_desc_only         0.415  0.235  0.104  0.272
+ridge base                    0.507  0.303 -0.004  0.359
+      base+morgan             0.506  0.217  0.108  0.354
+      base+pom_emb            0.531  0.203 -0.008  0.353
+      base+pom_emb_noleak     0.562  0.231 -0.010  0.359
+      base+pom_pred           0.535  0.261 -0.049  0.341
+      base+pom_pred_noleak    0.520  0.210  0.153  0.368
+      base+rdkit_desc         0.506  0.204 -0.002  0.334
+      morgan_only             0.294  0.167  0.325  0.275
+      pom_emb_noleak_only     0.398  0.170  0.426  0.297
+      pom_emb_only            0.390  0.133  0.327  0.270
+      pom_pred_noleak_only    0.416 -0.003  0.442  0.282
+      pom_pred_only           0.436  0.043  0.434  0.293
+      rdkit_desc_only         0.486  0.215  0.316  0.267

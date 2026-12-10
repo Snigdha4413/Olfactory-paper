@@ -1,0 +1,4 @@
+feature_set,reliable_frac,r_shift_pred,r2_shift_pred,r_shift_resid_pred,r_ratings_A,r_ratings_B,r_shift_implied_B
+morgan,0.188,0.079,0.008,0.091,0.318,0.372,0.082
+pom_emb_noleak,0.188,0.134,0.018,0.132,0.3,0.346,0.146
+rdkit_desc,0.188,0.107,0.017,0.112,0.292,0.349,0.129
